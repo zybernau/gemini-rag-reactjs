@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+:root {
+  --bg: #7287c9;
+  --fg: #e8ecf1;
+  --muted: #9aa8b4;
+  --primary: #6ea8fe;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  background: radial-gradient(1200px 800px at 10% 10%, #b0baf2 0%, #557bf9 60%, #060810 100%);
+  color: var(--fg);
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', sans-serif;
+}
+
+.MuiPaper-root {
+  /* background: rgba(193, 168, 168, 0.04) !important; */
+  background: radial-gradient(135deg, #0cefcd, #9feae3);
+  border: 1px solid rgba(207, 7, 7, 0.06) !important;
+  backdrop-filter: blur(8px);
+}
+
+.MuiTabs-root .MuiTab-root {
+  color: var(--muted);
+}
+
+.MuiTabs-root .Mui-selected {
+  color: var(--fg) !important;
+}
+
+button.MuiButton-contained {
+  background: linear-gradient(135deg, #cacaca, #a78bfa);
+}
+
