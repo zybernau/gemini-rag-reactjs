@@ -2,7 +2,9 @@
 
 :root {
   --bg: #7287c9;
-  --fg: #e8ecf1;
+  /* --fg: #e8ecf1; */
+
+  --fg: #FF00FF;
   --muted: #9aa8b4;
   --primary: #6ea8fe;
 }
@@ -16,6 +18,14 @@ body {
   background: radial-gradient(1200px 800px at 10% 10%, #b0baf2 0%, #557bf9 60%, #060810 100%);
   color: var(--fg);
   font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', sans-serif;
+}
+
+.gradient-text {
+  color: transparent; /* Make the text transparent */
+  background-image: linear-gradient(to right, rgba(201, 40, 191), rgb(88, 4, 65)); /* Apply a gradient as background */
+  background-clip: text; /* Clip the background to the text shape */
+  -webkit-background-clip: text; /* For older WebKit browsers */
+  -webkit-text-fill-color: transparent; /* For older WebKit browsers */
 }
 
 .MuiPaper-root {

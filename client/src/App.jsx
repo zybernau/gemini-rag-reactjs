@@ -118,7 +118,7 @@ export default function App() {
 
   return (
     <Container maxWidth="md" sx={{ py: 4 }}>
-      <Typography variant="h4" sx={{ mb: 2, fontWeight: 700 }}>RAG with Gemini + Chroma</Typography>
+      <Typography variant="h4" className="gradient-text" sx={{ mb: 2, fontWeight: 700 }}>RAG with Gemini + Chroma</Typography>
       <Paper sx={{ borderRadius: 3 }}>
         <Tabs value={tab} onChange={(_, v) => setTab(v)} aria-label="tabs" centered>
           <Tab label="Upload CSV" {...a11yProps(0)} />
